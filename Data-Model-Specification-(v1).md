@@ -1,4 +1,4 @@
-# Nomadly – Data Model Specification (v1)
+# Data Model Specification (v1)
 
 ## Overview
 
