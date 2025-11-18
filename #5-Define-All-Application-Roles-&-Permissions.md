@@ -48,5 +48,8 @@ Migration/defaults
 - Assign ROLE_APP_ADMIN sparingly.
 - Provide an admin UI/process to manage role assignments and, if applicable, role-to-privilege mappings.
 
+## How to create a new Authority
+
+https://www.jhipster.tech/tips/025_tip_create_new_authority.html
 
 
