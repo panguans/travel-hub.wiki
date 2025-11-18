@@ -2,6 +2,8 @@
 
 This spec describes all roles and permissions that Travel Hub users may have. These roles may change over time, but this spec must remain the source of truth for the roles map in the application. Therefore, any changes to roles or permissions should be promptly reflected in this document.
 
+# Specification
+
 
 ## Role catalog
 - JHipster defaults:
