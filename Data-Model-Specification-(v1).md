@@ -17,7 +17,7 @@ Domains covered:
 
 ---
 
-# 🟦 1. User & Profile Domain
+# 1. User & Profile Domain
 
 ## 1.1 **User**
 **Description:**  
@@ -126,7 +126,7 @@ Profile for travelers who book or request custom trips.
 
 ---
 
-# 🟦 2. Travel Content Domain
+# 2. Travel Content Domain
 
 ## 2.1 **Destination**
 **Description:**  
@@ -202,27 +202,7 @@ Daily itinerary for a trip.
 **Relationships:**  
 - N:1 → Trip
 
----
-
-# 🟦 8. Media / Images Domain (NEW)
-
-## 8.1 **Media**
-**Description:** Stores images linked to destinations and trips.
-
-**Attributes:**
-- `id`
-- `url` (or BLOB)
-- `entity_type` (ENUM: `trip`, `destination`)
-- `entity_id`
-- `created_at`
-
-**Relationships:**
-- N:1 → Trip (when entity_type = "trip")  
-- N:1 → Destination (when entity_type = "destination")  
-
----
-
-# 🟦 3. Booking & Custom Travel Domain
+# 3. Booking & Custom Travel Domain
 
 ## 3.1 **Booking**
 **Description:**  
@@ -288,7 +268,7 @@ Proposal submitted by an agency for a custom trip.
 
 ---
 
-# 🟦 4. Social & Community Domain
+# 4. Social & Community Domain
 
 ## 4.1 **Review**
 **Description:**  
@@ -342,7 +322,7 @@ Trip saved by a user in their favorites.
 
 ---
 
-# 🟦 5. Coupons & Promotions Domain
+# 5. Coupons & Promotions Domain
 
 ## 5.1 **Coupon**
 **Description:**  
@@ -381,7 +361,7 @@ Logs every use of a coupon by a user.
 
 ---
 
-# 🟦 6. Payment Domain
+# 6. Payment Domain
 
 ## 6.1 **Payment**
 **Description:**  
@@ -398,6 +378,24 @@ Payment record associated with a booking.
 
 **Relationships:**  
 - N:1 → Booking
+
+---
+
+# 7. Media / Images Domain (NEW)
+
+## 7.1 **Media**
+**Description:** Stores images linked to destinations and trips.
+
+**Attributes:**
+- `id`
+- `url` (or BLOB)
+- `entity_type` (ENUM: `trip`, `destination`)
+- `entity_id`
+- `created_at`
+
+**Relationships:**
+- N:1 → Trip (when entity_type = "trip")  
+- N:1 → Destination (when entity_type = "destination")  
 
 ---
 
