@@ -83,7 +83,7 @@ Represents a certified local guide offering services.
 
 ---
 
-## 3.1 **Region**
+## 1.4 **Region**
 **Description:**  
 Represents a geographic region covered by guides.
 
@@ -96,7 +96,7 @@ Represents a geographic region covered by guides.
 
 ---
 
-## 3.2 **GuideRegion**
+## 1.5 **GuideRegion**
 **Description:**  
 Pivot table linking guides to regions they operate in.
 
@@ -110,7 +110,7 @@ Pivot table linking guides to regions they operate in.
 
 ---
 
-## 1.4 **Traveler**
+## 1.6 **Traveler**
 **Description:**  
 Profile for travelers who book or request custom trips.
 
