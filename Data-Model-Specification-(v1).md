@@ -40,6 +40,7 @@ Base account representing any platform user (admin, traveler, guide, agency mana
 - 1:N → Review  
 - 1:N → Comment  
 - 1:N → Favorite  
+- N:N → Authority (through pivot table : jhi_user_authority)
 
 ---
 
@@ -73,7 +74,8 @@ Represents a certified local guide offering services.
 - `user_id`  
 - `bio`  
 - `languages`  
-- `price_per_day`  
+- `price`  
+- `period` (the price is : DAILY, HOURLY,...)  
 - `verification_status`
 
 **Relationships:**  
@@ -124,6 +126,19 @@ Profile for travelers who book or request custom trips.
 - 1:N → Booking  
 - 1:N → CustomTrip
 
+## 1.6 **Authority**
+**Description:**  
+Define the role of the user.
+
+**Attributes:**  
+- `id`  
+- `name`  
+- `isPersisted`  
+
+**Relationships:**  
+- N:N → User
+
+
 ---
 
 # 2. Travel Content Domain
@@ -139,11 +154,14 @@ Represents a geographical location or region.
 - `country`  
 - `description`  
 - `average_cost`
+- `userId`
 
 **Relationships:**  
 - 1:N → Trip  
 - 1:N → CustomTrip
+- N:1 → User (Agency or Traveler if it's a costum trip)
 - 1:N → Media (entity_type = destination)
+
 
 ---
 
@@ -217,6 +235,7 @@ A reservation made by a traveler for a trip.
 - `start_date`  
 - `status`  
 - `total_price`  
+- `quotion`  
 - `coupon_id` (optional)
 
 **Relationships:**  
